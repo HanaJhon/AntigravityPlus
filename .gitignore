@@ -1,0 +1,11 @@
+node_modules/
+dist/
+release*/
+*.tmp
+.env*
+*.log
+app-data.json
+requests.jsonl
+config-*.json
+.DS_Store
+Thumbs.db

@@ -1,0 +1,38 @@
+{
+  "name": "antigravity-plus",
+  "productName": "Antigravity++",
+  "version": "1.0.0",
+  "description": "Antigravity 专用 API 中转站桌面管理工具",
+  "main": "dist/main/index.js",
+  "author": "Antigravity++",
+  "license": "MIT",
+  "scripts": {
+    "dev:renderer": "vite",
+    "build:main": "node scripts/build-main.mjs",
+    "build:renderer": "vite build",
+    "build": "npm run build:main && npm run build:renderer",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.node.json --noEmit",
+    "test": "vitest run",
+    "pack": "npm run build && electron-builder --win --dir --config electron-builder.yml",
+    "dist:win": "npm run build && electron-builder --win nsis zip --x64 --config electron-builder.yml",
+    "start": "npm run build && electron ."
+  },
+  "dependencies": {
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.18",
+    "@types/react-dom": "^18.3.5",
+    "@vitejs/plugin-react": "^4.3.4",
+    "electron": "^33.3.1",
+    "electron-builder": "^25.1.8",
+    "esbuild": "^0.24.2",
+    "rcedit": "^5.0.2",
+    "typescript": "^5.7.2",
+    "vite": "^6.0.6",
+    "vitest": "^2.1.8"
+  }
+}

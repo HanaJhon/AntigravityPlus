@@ -1,0 +1,136 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024" fill="none">
+  <defs>
+    <!-- Deep midnight indigo to violet squircle backdrop -->
+    <linearGradient id="bgGrad" x1="120" y1="80" x2="904" y2="944" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0A102B" />
+      <stop offset="52%" stop-color="#1A1852" />
+      <stop offset="100%" stop-color="#3F1E82" />
+    </linearGradient>
+
+    <!-- Top-left electric cyan aurora -->
+    <radialGradient id="cyanGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(260 220) rotate(45) scale(560)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#38BDF8" stop-opacity="0.08" />
+      <stop offset="100%" stop-color="#38BDF8" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Bottom-right violet nebula lift -->
+    <radialGradient id="violetGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(800 840) rotate(-135) scale(560)">
+      <stop offset="0%" stop-color="#C084FC" stop-opacity="0.34" />
+      <stop offset="55%" stop-color="#7C3AED" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#7C3AED" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Anti-gravity levitation glow beneath the floating A -->
+    <radialGradient id="levitationHalo" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(454 786) scale(250 64)">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.60" />
+      <stop offset="55%" stop-color="#818CF8" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#818CF8" stop-opacity="0" />
+    </radialGradient>
+
+    <!-- Orbital ring gradient -->
+    <linearGradient id="orbitGrad" x1="150" y1="680" x2="860" y2="390" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16" />
+      <stop offset="28%" stop-color="#38BDF8" stop-opacity="0.96" />
+      <stop offset="72%" stop-color="#A78BFA" stop-opacity="0.96" />
+      <stop offset="100%" stop-color="#E879F9" stop-opacity="0.20" />
+    </linearGradient>
+
+    <!-- Left facet of geometric A (bright crisp ice-white to cyan) -->
+    <linearGradient id="aLeftGrad" x1="454" y1="196" x2="210" y2="752" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" />
+      <stop offset="58%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#7DD3FC" />
+    </linearGradient>
+
+    <!-- Right facet of geometric A (soft pearl to luminous violet) -->
+    <linearGradient id="aRightGrad" x1="454" y1="196" x2="698" y2="752" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F1F5F9" />
+      <stop offset="55%" stop-color="#DDD6FE" />
+      <stop offset="100%" stop-color="#A78BFA" />
+    </linearGradient>
+
+    <!-- Floating core crossbar gradient -->
+    <linearGradient id="coreGrad" x1="354" y1="600" x2="554" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38BDF8" />
+      <stop offset="50%" stop-color="#E0F2FE" />
+      <stop offset="100%" stop-color="#C084FC" />
+    </linearGradient>
+
+    <!-- ++ electric cyan accent -->
+    <linearGradient id="plusGrad" x1="650" y1="210" x2="870" y2="410" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#67E8F9" />
+      <stop offset="55%" stop-color="#38BDF8" />
+      <stop offset="100%" stop-color="#818CF8" />
+    </linearGradient>
+
+    <!-- Subtle inner border highlight -->
+    <linearGradient id="borderGrad" x1="128" y1="64" x2="896" y2="960" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.32" />
+      <stop offset="50%" stop-color="#818CF8" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#C084FC" stop-opacity="0.30" />
+    </linearGradient>
+
+    <!-- Soft drop shadow for floating emblem -->
+    <filter id="emblemShadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="0" dy="18" stdDeviation="20" flood-color="#05081A" flood-opacity="0.54" />
+    </filter>
+
+    <filter id="plusGlow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="0" stdDeviation="12" flood-color="#38BDF8" flood-opacity="0.58" />
+    </filter>
+
+    <clipPath id="squircleClip">
+      <rect x="48" y="48" width="928" height="928" rx="212" />
+    </clipPath>
+  </defs>
+
+  <!-- Main rounded squircle background -->
+  <g clip-path="url(#squircleClip)">
+    <rect x="48" y="48" width="928" height="928" rx="212" fill="url(#bgGrad)" />
+    <rect x="48" y="48" width="928" height="928" rx="212" fill="url(#cyanGlow)" />
+    <rect x="48" y="48" width="928" height="928" rx="212" fill="url(#violetGlow)" />
+
+    <!-- Subtle architectural orbital rings in far background -->
+    <circle cx="512" cy="512" r="392" stroke="#FFFFFF" stroke-opacity="0.045" stroke-width="2" />
+    <circle cx="512" cy="512" r="290" stroke="#38BDF8" stroke-opacity="0.06" stroke-width="2" />
+
+    <!-- Anti-gravity levitation glow under the floating A -->
+    <ellipse cx="454" cy="792" rx="236" ry="54" fill="url(#levitationHalo)" />
+
+    <!-- Back half of tilted orbital ring (behind the A) -->
+    <g transform="rotate(-17 472 562)">
+      <path d="M 150 562 A 322 100 0 0 1 794 562" stroke="url(#orbitGrad)" stroke-width="24" stroke-linecap="round" opacity="0.42" />
+    </g>
+
+    <!-- Floating Geometric Anti-Gravity "A" Prism (seamless razor-sharp apex) -->
+    <g filter="url(#emblemShadow)">
+      <!-- Left ascending prism facet: apex (454, 198), inner peak (454, 378), outer foot (206, 744), inner foot (314, 744) -->
+      <path d="M 454 198 L 454 378 L 314 744 L 206 744 L 428 214 C 435 203 444 198 454 198 Z" fill="url(#aLeftGrad)" />
+      <!-- Right ascending prism facet: exact mirror across x=454 -->
+      <path d="M 454 198 C 464 198 473 203 480 214 L 702 744 L 594 744 L 454 378 Z" fill="url(#aRightGrad)" />
+      <!-- Floating anti-gravity energy crossbar -->
+      <rect x="358" y="566" width="192" height="60" rx="30" fill="url(#coreGrad)" />
+      <!-- Levitating core orb directly beneath crossbar -->
+      <circle cx="454" cy="712" r="27" fill="#67E8F9" />
+    </g>
+
+    <!-- Front half of tilted orbital ring (sweeping across in front of the A) -->
+    <g transform="rotate(-17 472 562)">
+      <path d="M 794 562 A 322 100 0 0 1 150 562" stroke="url(#orbitGrad)" stroke-width="28" stroke-linecap="round" />
+    </g>
+
+    <!-- Crisp "++" Neon Accents (top-right, balanced & legible at 16px) -->
+    <g filter="url(#plusGlow)">
+      <!-- First "+" -->
+      <rect x="648" y="254" width="112" height="34" rx="17" fill="url(#plusGrad)" />
+      <rect x="687" y="215" width="34" height="112" rx="17" fill="url(#plusGrad)" />
+      <!-- Second "+" -->
+      <rect x="766" y="346" width="100" height="30" rx="15" fill="url(#plusGrad)" opacity="0.96" />
+      <rect x="801" y="311" width="30" height="100" rx="15" fill="url(#plusGrad)" opacity="0.96" />
+    </g>
+  </g>
+
+  <!-- Crisp specular squircle rim -->
+  <rect x="52" y="52" width="920" height="920" rx="208" stroke="url(#borderGrad)" stroke-width="8" />
+</svg>
